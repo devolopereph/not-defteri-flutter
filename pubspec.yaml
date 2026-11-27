@@ -27,7 +27,11 @@ dependencies:
   path_provider: ^2.1.5
   
   # Rich Text Editor
-  appflowy_editor: ^6.2.0
+  # pub.dev 6.2.0 misses TextInputClient.onFocusReceived (Flutter 3.47+); pinned to upstream fix
+  appflowy_editor:
+    git:
+      url: https://github.com/AppFlowy-IO/appflowy-editor.git
+      ref: 01eccc6ee36bd07698bd80915289fe7070478cd2
   
   # Image Picker
   image_picker: ^1.2.1
@@ -44,7 +48,7 @@ dependencies:
   # Backup & Restore
   share_plus: ^10.1.4
   archive: ^4.0.4
-  file_picker: 10.3.8
+  file_picker: ^10.3.10
   introduction_screen: ^4.0.0
   emoji_picker_flutter: ^4.4.0
   pinput: ^6.0.1
